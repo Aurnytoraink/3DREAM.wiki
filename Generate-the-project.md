@@ -22,12 +22,21 @@ source scripts/gen_project.tcl
 >
 > The previous version will be renamed as `projects/3DREAM_ONBOARD_RECORD_YYYYMMDD_HHMMSS`.
 
+## Generate a Hardware Design File (XSA)
+1. Open Vivado project
+2. Compile all steps (synthesis, place&root, bitstream)
+3. Export the hardware using **File > Export > Export Hardware** and select the **include bitstream** option
+4. Save the XSA file as `PDMPCM_DMA.xsa` inside the `/firmware` folder
+
+> [!tip]
+> You can rename it to a different name, but then you will have to change the name inside Vitis project
+
 # Vitis
 
 Before generating the Vitis project, you will need to compile the bitstream.
-1. Set `software` as your workplace folder.
-2. Create a new platform with the previously generated bitstream image, located inside `/firmware`.
-
+1. Set `/software` as your workplace folder.
+2. Create a new platform with the previously generated hardware file (XSA), located inside `/firmware`.
+3. Now, you should see a platform containing hardware information and drivers, and the `recorder_sd_dma` application. You may need to relink the app to the generated platform.
 
 # File structure
 
@@ -39,7 +48,7 @@ Before generating the Vitis project, you will need to compile the bitstream.
 ├── ext_data       # External data
 ├── hdl            # HDL modules
 ├── ip_block       # Xilinx IP configuration files
-├── firmware       # Keep your generated bitstream image in that folder
+├── firmware       # Generated Hardware Design Files (XSA)
 ├── modules        # External HDL librairies
 ├── projects       # Vivado project will be generated inside this folder (`.gitignore` is set to ignore this folder)
 ├── scripts        # TCL automatisation scripts (e.g. generating a new project)
