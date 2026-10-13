@@ -38,6 +38,9 @@ Before generating the Vitis project, you will need to compile the bitstream.
 2. Create a new platform with the previously [[generated hardware file (XSA) | Generate-the-project#generate-a-hardware-design-file-xsa]], located inside `/firmware`.
 3. Now, you should see a platform containing hardware information and drivers, and the `recorder_sd_dma` application. You may need to relink the app to the generated platform.
 
+> [!tip]
+> For more information, please consult [Vitis UG1400 documentation](https://docs.amd.com/r/2025.2-English/ug1400-vitis-embedded/Creating-a-Platform-Component-from-XSA)
+
 # File structure
 
 ```bash
