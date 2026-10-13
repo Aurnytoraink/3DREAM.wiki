@@ -35,7 +35,7 @@ source scripts/gen_project.tcl
 
 Before generating the Vitis project, you will need to compile the bitstream.
 1. Set `/software` as your workplace folder.
-2. Create a new platform with the previously generated hardware file (XSA), located inside `/firmware`.
+2. Create a new platform with the previously [[generated hardware file (XSA) | Generate-the-project#generate-a-hardware-design-file-xsa]], located inside `/firmware`.
 3. Now, you should see a platform containing hardware information and drivers, and the `recorder_sd_dma` application. You may need to relink the app to the generated platform.
 
 # File structure
