@@ -9,7 +9,7 @@ For more information, check the original [project website](https://team.inria.fr
 As for my contribution, I worked on this project as part of my final internship.
 
 
-## Current state
+# Current state
 
 The current protype works with 16 MEMS capsule and can record a 32 bits uncompressed audio stream on a SD card. The system seems stable, as it was possible to record during 30 minutes.
 
@@ -17,7 +17,7 @@ The audio processing pipeline is not finished and still need some work. Thus, th
 
 In the next update, the system will operate independently, launching recordings at regular intervals based on the defined user settings.
 
-## Compatible boards
+# Compatible boards
 
 This project was initially designed to support the following development boards, which are both based on a [Xilinx Zynq-7000](https://docs.amd.com/v/u/en-US/ds190-Zynq-7000-Overview) FPGA.
 
