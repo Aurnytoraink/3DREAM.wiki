@@ -7,3 +7,5 @@ The PDM-to-PCM convertion is performed via a Delta-Sigma demodulation, using a s
 For more information, I would recommend you to check those articles:
 - [A Beginner's Guide To Cascaded Integrator-Comb (CIC) Filters](https://www.dsprelated.com/showarticle/1337.php)
 - [AMD CIC Compiler v4.0 LogiCore PG140](https://docs.amd.com/r/en-US/pg140-cic-compiler/Introduction)
+- [PDM Microphones and Sigma-Delta A/D Conversion](https://tomverbeure.github.io/2020/10/04/PDM-Microphones-and-Sigma-Delta-Conversion.html)
+- [PDM2PCM IP Cast](https://www.cast-inc.com/interfaces/audio/pdm2pcm)
