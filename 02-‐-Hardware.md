@@ -16,9 +16,9 @@ They're all hooked up to the same clock signal, which is fed in through a single
 
 ## How to add more microphones
 
-1. Using board pinout, identify available IO port for data signal and an additional clock.
-2. Update the design so the channel count and frequency settings are aligned.[^1]
+1. Using previous board pinout, identify available IO port for data signal and an additional clock.
+2. Update the [block design](../blob/main/bd/top_pdm_record.tcl) so the channel count and frequency settings are aligned.[^1]
 3. Assign the physical port to your design inside the IO constraint file [pdm_record_io.xdc](../blob/main/constraints/pdm_record_io.xdc).
 
 
-[^1]: Although the design is supposed to be modular, thanks to generic VHDL property, some parts may still require some modifications.
+[^1]: Although the vast majority of the code is modular, thanks to the use of VHDL generic property, some parts may still require some modifications.
